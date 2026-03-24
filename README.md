@@ -86,13 +86,13 @@ cp .env.example .env
 # Edit .env with your API key and email credentials
 
 # 3. Edit your researcher profile
-nano config/profiles/tavis.yaml
+nano config/profiles/your_name.yaml
 
 # 4. Test with a dry run (no emails sent, preview saved)
-python run_weekly.py --dry-run --profile tavis
+python run_weekly.py --dry-run --profile your_name
 
 # 5. On-demand search
-python run_search.py --query "microbiome" --profile tavis
+python run_search.py --query "microbiome" --profile your_name
 
 # 6. Full weekly pipeline
 python run_weekly.py
