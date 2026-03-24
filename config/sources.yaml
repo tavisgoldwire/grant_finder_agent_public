@@ -1,0 +1,173 @@
+# =============================================================================
+# Grant Sources Configuration - Optimized for Graduate Students
+# =============================================================================
+# The valuable grants for master's students are $500-$25,000 awards from
+# societies, zoos, foundations, and university pages. Federal APIs mostly
+# return faculty-level R01s and are deprioritized.
+# =============================================================================
+
+sources:
+
+  # --- TIER 1: UF Internal ---
+
+  uf_biology:
+    type: "scrape"
+    enabled: true
+    description: "UF Biology department awards and funding"
+    urls:
+      - "https://biology.ufl.edu/graduate/funding/"
+      - "https://biology.ufl.edu/graduate/awards/"
+
+  uf_clas:
+    type: "scrape"
+    enabled: true
+    description: "UF CLAS graduate funding"
+    urls:
+      - "https://www.clas.ufl.edu/graduate-funding/"
+
+  uf_graduate_school:
+    type: "scrape"
+    enabled: true
+    description: "UF Graduate School fellowships"
+    urls:
+      - "https://graduateschool.ufl.edu/prospective-students/funding/fellowships/"
+
+  # --- TIER 2: Professional Society Awards (HIGH VALUE) ---
+
+  esa_awards:
+    type: "scrape"
+    enabled: true
+    description: "Ecological Society of America awards"
+    urls:
+      - "https://www.esa.org/about/awards/"
+
+  asm_awards:
+    type: "scrape"
+    enabled: true
+    description: "American Society for Microbiology student awards"
+    urls:
+      - "https://asm.org/awards"
+
+  wildlife_society:
+    type: "scrape"
+    enabled: true
+    description: "The Wildlife Society student grants"
+    urls:
+      - "https://wildlife.org/next-generation/"
+
+  scb_awards:
+    type: "scrape"
+    enabled: true
+    description: "Society for Conservation Biology student awards ($1k)"
+    urls:
+      - "https://conbio.org/membership/scb-awards"
+
+  sigma_xi:
+    type: "scrape"
+    enabled: true
+    description: "Sigma Xi Grants in Aid of Research (up to $5k)"
+    urls:
+      - "https://www.sigmaxi.org/programs/grants-in-aid"
+
+  animal_behavior_society:
+    type: "scrape"
+    enabled: true
+    description: "Animal Behavior Society student research grants"
+    urls:
+      - "https://www.animalbehaviorsociety.org/web/awards-student-research.php"
+
+  # --- TIER 3: Zoo and Wildlife Conservation Funds ---
+
+  aza_cgf:
+    type: "scrape"
+    enabled: true
+    description: "AZA Conservation Grants Fund (~$18k avg)"
+    urls:
+      - "https://www.aza.org/conservation-funding/"
+      - "https://www.aza.org/cgf-information-for-applicants"
+
+  aza_other_funding:
+    type: "scrape"
+    enabled: true
+    description: "AZA other conservation funding sources list"
+    urls:
+      - "https://www.aza.org/other-conservation-funding-sources"
+
+  zoo_miami:
+    type: "scrape"
+    enabled: true
+    description: "Zoo Miami Wildlife Conservation Fund (up to $5k)"
+    urls:
+      - "https://www.zoomiami.org/zoo-miami-wildlife-conservation-grants"
+
+  disney_conservation:
+    type: "scrape"
+    enabled: true
+    description: "Disney Conservation Fund grants"
+    urls:
+      - "https://www.disney.com/conservation-fund"
+
+  san_diego_zoo:
+    type: "scrape"
+    enabled: true
+    description: "San Diego Zoo Wildlife Alliance opportunities"
+    urls:
+      - "https://science.sandiegozoo.org/opportunities"
+
+  # --- TIER 4: Curated Grant Lists (META-SOURCES) ---
+
+  terra_viva:
+    type: "scrape"
+    enabled: true
+    description: "Terra Viva Grants - zoo and wildlife grants directory"
+    urls:
+      - "https://www.terravivagrants.org/group-2-biodiversity-conservation-wildlife/zoos-botanic-gardens-and-museums-multiple-short-profiles/"
+
+  microbiome_grants_list:
+    type: "scrape"
+    enabled: true
+    description: "Curated list of microbiome research grants"
+    urls:
+      - "https://blog.microbiomeinsights.com/microbiome-grants-0"
+
+  duke_ecology_funding:
+    type: "scrape"
+    enabled: true
+    description: "Duke Ecology curated funding list (many external links)"
+    urls:
+      - "https://ecology.duke.edu/funding-opportunities/"
+
+  montana_state_funding:
+    type: "scrape"
+    enabled: true
+    description: "MSU Ecology grad funding list"
+    urls:
+      - "https://www.montana.edu/ecology/gradfunding.html"
+
+  # --- TIER 5: Federal APIs (LOW PRIORITY for grad students) ---
+
+  grants_gov:
+    type: "api"
+    enabled: true
+    description: "Federal grants - mostly faculty-level, occasionally relevant"
+    base_url: "https://api.grants.gov/v1/api/search2"
+
+  nsf:
+    type: "api"
+    enabled: false
+    description: "DISABLED — NSF Awards API returns funded past projects, not open applications"
+    base_url: "https://www.research.gov/awardapi-service/v1/awards.json"
+
+  nih_reporter:
+    type: "api"
+    enabled: false
+    description: "NIH Reporter - rarely relevant for master's students"
+    base_url: "https://api.reporter.nih.gov/v2/projects/search"
+
+  # --- TIER 6: Newsletter inbox (enable after setup) ---
+
+  newsletter_inbox:
+    type: "email"
+    enabled: false
+    description: "Parse grant announcements from newsletter subscriptions"
+    check_last_days: 7

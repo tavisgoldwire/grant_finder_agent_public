@@ -1,0 +1,33 @@
+# TEMPLATE: Copy and rename for each lab member
+# Usage: cp TEMPLATE.yaml labmate.yaml && nano labmate.yaml
+name: "Lab Member Name"
+email: "labmate@ufl.edu"
+department: "Biology"
+institution: "University of Florida"
+degree_level: "masters"           # masters | phd | postdoc | faculty
+
+keywords:
+  - term: "primary research topic"
+    weight: 1.0
+  - term: "secondary topic"
+    weight: 0.7
+
+research_summary: >
+  Brief description of your research focus and methods.
+
+eligibility:
+  citizenship: "US"
+  career_stage:
+    - "graduate_student"
+  min_award: 500
+  max_award: 100000
+  exclude_keywords:
+    - "faculty only"
+    - "postdoctoral"
+    - "tenure-track"
+
+# Grants you've already received, are ineligible for, or don't want.
+# Uses fuzzy matching on title — "GRFP" will match "NSF GRFP" etc.
+exclude_grants: []
+  # - "NSF GRFP"
+  # - "Ford Foundation Fellowship"

@@ -1,0 +1,10 @@
+# Discovered Grant Sources - AUTO-POPULATED by web_discovery.py
+# This file is updated automatically. Sources persist for 7 days.
+# Do not edit manually unless you want to pin a source permanently.
+
+_metadata:
+  last_updated: null
+  ttl_days: 7
+  total_sources: 0
+
+discovered_sources: {}

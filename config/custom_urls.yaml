@@ -1,0 +1,81 @@
+# =============================================================================
+# Custom Grant Sources — Add URLs here!
+# =============================================================================
+# This is the easiest way to grow the agent's source list. When anyone in
+# the lab finds a useful grant page, just add it here and push to GitHub.
+#
+# Format: One URL per line under a descriptive name. The agent will scrape
+# these pages for grant/award/fellowship mentions every week.
+#
+# You do NOT need to edit any code — just add entries below and push.
+# =============================================================================
+
+custom_sources:
+
+  # --- Example entry (copy this pattern) ---
+  # my_new_source:
+  #   description: "Brief description of what's on this page"
+  #   urls:
+  #     - "https://example.org/grants-page"
+
+  # --- Zoo and aquarium conservation funds ---
+
+  disney_conservation:
+    description: "Disney Conservation Fund grants"
+    urls:
+      - "https://www.disney.com/conservation-fund"
+
+  chester_zoo:
+    description: "Chester Zoo conservation scholarships and research grants"
+    urls:
+      - "https://www.chesterzoo.org/what-we-do/conservation-and-research/"
+
+  # smithsonian_fellowships:
+  #   description: "Smithsonian Conservation Biology Institute fellowships"
+  #   NOTE: Returns 403 — site blocks automated requests
+  #   urls:
+  #     - "https://nationalzoo.si.edu/conservation/internships-and-fellowships"
+
+  # --- Microbiome and sequencing specific ---
+
+  # noster_prize:
+  #   description: "NOSTER & Science Microbiome Prize ($25k)"
+  #   NOTE: Returns 403 — site blocks automated requests
+  #   urls:
+  #     - "https://www.science.org/content/page/noster-science-microbiome-prize"
+
+  oxford_nanopore_grants:
+    description: "Oxford Nanopore community grants and programs"
+    urls:
+      - "https://nanoporetech.com/community"
+
+  # --- General ecology / conservation ---
+
+  explorers_club:
+    description: "Explorers Club exploration and field research grants"
+    urls:
+      - "https://www.explorers.org/grants/"
+
+  national_geographic:
+    description: "National Geographic Society grants"
+    urls:
+      - "https://www.nationalgeographic.org/funding-opportunities/grants/"
+
+  garden_club_america:
+    description: "Garden Club of America conservation/ecology awards"
+    urls:
+      - "https://www.gcamerica.org/scholarships"
+
+  # --- Florida-specific ---
+
+  florida_wildlife_commission:
+    description: "FWC grants and funding"
+    urls:
+      - "https://myfwc.com/conservation/special-initiatives/fwli/"
+
+  # --- ADD YOUR SOURCES BELOW THIS LINE ---
+  # Just follow the pattern above:
+  #   name_no_spaces:
+  #     description: "What grants are on this page"
+  #     urls:
+  #       - "https://the-url.org/grants/"
