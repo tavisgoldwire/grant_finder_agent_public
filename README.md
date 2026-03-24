@@ -11,8 +11,7 @@ grant_finder_agent/
 │   └── Grant_Finder.png       # Mascot header image for email digests
 ├── config/
 │   ├── profiles/              # One YAML file per researcher
-│   │   ├── tavis.yaml         # Keywords, email, eligibility
-│   │   ├── sam.yaml
+│   │   ├── your_name.yaml     # Keywords, email, eligibility
 │   │   └── TEMPLATE.yaml      # Copy this for new lab members
 │   ├── sources.yaml           # Core grant source definitions
 │   ├── custom_urls.yaml       # User-added grant page URLs
