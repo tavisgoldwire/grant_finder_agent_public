@@ -3,6 +3,8 @@
 An automated agent that discovers, scores, and delivers relevant grant opportunities
 to researchers via weekly HTML email digests.
 
+This is a clone of the Grant Finding Agent I developed for myself and labmates with all personal information removed. I created this after finding out about a grant last second and did not want to repeat that. 
+
 ## Architecture
 
 ```
